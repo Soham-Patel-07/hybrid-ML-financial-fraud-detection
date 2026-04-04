@@ -1,6 +1,13 @@
 # Contributing to Financial Fraud Detection Project
 
-Thank you for considering contributing to this project!
+This is a solo project developed as part of an M.Sc. dissertation at the University of East London.
+
+## Project Author
+
+- **Author**: [Your Name]
+- **Course**: M.Sc. Computer Science - Artificial Intelligence and Machine Vision
+- **Institution**: University of East London
+- **Completion Date**: May 2025
 
 ## How to Contribute
 
@@ -44,9 +51,6 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install dependencies
 pip install -r REQUIREMENTS.txt
-
-# Install development dependencies
-pip install -r REQUIREMENTS-dev.txt
 ```
 
 ## Code Style

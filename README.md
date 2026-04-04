@@ -49,6 +49,11 @@ Financial Fraud Detection/
 ├── CONTRIBUTING.md                     # Contribution guidelines
 ├── REQUIREMENTS.txt                    # Python dependencies
 ├── CHANGELOG.md                        # Version history
+├── Screenshot/                        # Project screenshots
+│   ├── 1 Distribution of fraud vs normal transactions.png
+│   ├── 2 Correlations matrix of numberical features.png
+│   ├── 3 Model comparison - Accuracy.png
+│   └── 4 Comprehensive model evaluation.png
 ├── docs/
 │   ├── DATASET.md                      # Dataset documentation
 │   ├── MODELS.md                      # Model descriptions
@@ -134,6 +139,20 @@ The project evaluates models using:
 - ROC-AUC Score
 - Confusion Matrix
 - ROC Curve
+
+## Screenshots
+
+### 1. Distribution of Fraud vs Normal Transactions
+![Distribution of fraud vs normal transactions](Screenshot/1%20Distribution%20of%20fraud%20vs%20normal%20transactions.png)
+
+### 2. Correlation Matrix of Numerical Features
+![Correlation matrix](Screenshot/2%20Correlations%20matrix%20of%20numberical%20features.png)
+
+### 3. Model Comparison - Accuracy
+![Model comparison - Accuracy](Screenshot/3%20Model%20comparison%20-%20Accuracy.png)
+
+### 4. Comprehensive Model Evaluation
+![Comprehensive model evaluation](Screenshot/4%20Comprehensive%20model%20evaluation.png)
 
 ## Documentation
 

@@ -4,10 +4,10 @@ This is a solo project developed as part of an M.Sc. dissertation at the Univers
 
 ## Project Author
 
-- **Author**: [Your Name]
-- **Course**: M.Sc. Computer Science - Artificial Intelligence and Machine Vision
+- **Author**: Soham Patel
+- **Course**: M.Sc. Computer Science - Dissertation
 - **Institution**: University of East London
-- **Completion Date**: May 2025
+- **Completion Date**: September 2025
 
 ## How to Contribute
 
